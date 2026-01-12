@@ -20,8 +20,8 @@ const lato = Lato({
 });
 
 export const metadata = {
-  title: "TP2 - Movies",
-  description: "With love from Maimo",
+  title: "Popcorn.js",
+  description: "Micaela Svatzky - 2025",
 };
 
 export default function RootLayout({ children }) {
